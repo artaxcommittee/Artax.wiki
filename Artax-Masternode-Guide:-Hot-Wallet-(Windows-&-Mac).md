@@ -1,3 +1,5 @@
+![](https://github.com/NinjaFoot/Artax-XAX-/blob/master/ArtaxLogoBlacktext.png) 
+
 ### Disclaimer:<BR>
 The type of Masternode setup in this guide is **not** recommended. We strongly urge you to run a cold masternode setup utilizing a linux VPS. In a hot setup, all of your coins are co-located on your masternode, the IP address of which is made public. This poses a security threat to your coins, whereas a cold setup is less risky because the coins are not located on the same device as the masternode. 
 <BR><BR>Whatever setup you chose, **always encrypt and backup your wallet** (wallet.dat) file. For information on how to run a cold masternode setup, please see this guide: [Artax Masternode Guide, Step by Step (Windows and Mac)](https://github.com/NinjaFoot/Artax-XAX-/wiki/Artax-Masternode-Guide,-Step-by-Step-(Windows-and-Mac))
