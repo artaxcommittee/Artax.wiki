@@ -1,3 +1,5 @@
+![](https://github.com/NinjaFoot/Artax-XAX-/blob/master/ArtaxLogoBlacktext.png) 
+
 ##  Artax Mac Wallet Guide: Missing Libraries
 
 If the Artax Mac wallet presents an error upon first starting it, you may be missing a library that is required for the application to run. This guide will install the required library on your mac in a few simple steps.
