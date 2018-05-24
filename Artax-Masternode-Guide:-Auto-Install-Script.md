@@ -42,7 +42,7 @@ Connect your VPS with an SSH client like PuTTy (Windows) or Terminal (Mac) and r
 2. `sudo chmod +x install_artax_mn_1.2.sh`<br>
 3. `./install_artax_mn_1.2.sh`<br>
 
-Because the script places the Artax binaries in the /usr/bin folder, there is no need to type './' before running artaxd or artax-cli. Start your daemon using `artaxd -daemon` from any directory, and stop it using `artax-cli stop`.
+Because the script places the Artax binaries in the /usr/bin folder, there is no need to type './' before running artaxd or artax-cli. Start your daemon using `artaxd` from any directory, and stop it using `artax-cli stop`.
 
 **Note:** Regarding addnode entries: if your daemon is not making any connections after a few minutes from starting it with the addnode entries used in the script, you may need to update your list of active nodes. The two best ways to get a current node list are by copying the most recent list in the #nodes chat on our Discord server, or by visiting [artax.mn.zone](http://artax.mn.zone) and clicking the icon next to 'ADDNODES:'. This will copy a small list of active nodes to your computer's clipboard. You can then paste that list directly in your .conf file.<BR>
 
