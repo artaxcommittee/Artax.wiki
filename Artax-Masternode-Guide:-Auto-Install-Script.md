@@ -38,9 +38,9 @@ Prerequisites:
 ### Phase 2: Run these commands on your Ubuntu Linux 16.04 VPS
 Connect your VPS with an SSH client like PuTTy (Windows) or Terminal (Mac) and run the following:
 <BR>(Each number represents **one line** of a command)<BR>
-1. `wget https://github.com/artaxcommittee/Artax/releases/download/1.1/install_artax_mn_1.1.sh`<br>
-2. `sudo chmod +x install_artax_mn_1.1.sh`<br>
-3. `./install_artax_mn_1.1.sh`<br>
+1. `wget https://github.com/artaxcommittee/Artax/releases/download/1.2/install_artax_mn_1.2.sh`<br>
+2. `sudo chmod +x install_artax_mn_1.2.sh`<br>
+3. `./install_artax_mn_1.2.sh`<br>
 
 Because the script places the Artax binaries in the /usr/bin folder, there is no need to type './' before running artaxd or artax-cli. Start your daemon using `artaxd -daemon` from any directory, and stop it using `artax-cli stop`.
 
@@ -52,12 +52,4 @@ Because the script places the Artax binaries in the /usr/bin folder, there is no
 3. Click the “`My Masternodes`” sub-tab
 4. Select the masternode you would like to start (click)
 5. Click the “`Start alias`” button
-6. You should receive a message stating that your masternode has started successfully
-
-Credit and notes: Thanks to @HawkEye for creating the original script, @Boostx for editing it. 
-
-**Note:** Please be aware that the version of the script used in this guide is a customized edit which differs from the original in the following ways:
-
-1. A 2GB swap file will be created instead of 4GB
-2. 'externalip=' will be used instead of 'bind=' when populating artax.conf
-3. Some editing of the prompt text (spelling and clarity) was done
+6. You should receive a message stating that your masternode has started successfully 
