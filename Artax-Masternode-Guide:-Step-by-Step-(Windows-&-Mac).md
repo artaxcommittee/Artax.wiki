@@ -1,6 +1,6 @@
 ![](https://github.com/NinjaFoot/Artax-XAX-/blob/master/ArtaxLogoBlacktext.png)
 ##  Artax Masternode Guide: Cold Windows or Mac Local Wallet + Linux VPS
-Following this guide will allow you to set up an Artax Masternode. The method used in this guide is a more comprehensive approach to setting up a masternode for Artax. For a simpler approach, you may try the auto-install script guide located here: [https://github.com/NinjaFoot/Artax-XAX-/wiki/Artax-Masternode-Auto-Install-Script-Guide]().
+Following this guide will allow you to set up an Artax Masternode. The method used in this guide is a more comprehensive approach to setting up a masternode for Artax. For a simpler approach, you may try the auto-install script guide located here: [https://github.com/artaxcommittee/Artax/wiki/Artax-Masternode-Guide:-Auto-Install-Script]().
 <BR><BR>
 Prerequisites:
 1. VPS Running Ubuntu 16.04 with at least 1GB RAM
