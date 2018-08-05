@@ -38,7 +38,7 @@ Prerequisites:
 ### Phase 2: Run these commands on your Ubuntu Linux 16.04 VPS
 Connect your VPS with an SSH client like PuTTy (Windows) or Terminal (Mac) and run the following:
 <BR>(Each number represents **one line** of a command)<BR>
-1. `wget https://github.com/artaxcommittee/Auto-Install-Script/releases/download/1.3/install_artax_mn_1.3.sh`<br>
+1. `wget https://github.com/artaxcommittee/Auto-Install-Script/releases/download/1.3/install_artax_mn.sh`<br>
 2. `sudo chmod +x install_artax_mn_1.2.sh`<br>
 3. `./install_artax_mn_1.2.sh`<br>
 
