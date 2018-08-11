@@ -39,7 +39,7 @@ Prerequisites:
 Connect your VPS with an SSH client like PuTTy (Windows) or Terminal (Mac) and run the following:
 <BR>(Each number represents **one line** of a command)<BR>
 1. `wget https://github.com/artaxcommittee/Auto-Install-Script/releases/download/1.3/install_artax_mn.sh`<br>
-2. `sudo chmod +x install_artax_mn`<br>
+2. `sudo chmod +x install_artax_mn.sh`<br>
 3. `./install_artax_mn.sh`<br>
 
 Because the script places the Artax binaries in the /usr/bin folder, there is no need to type './' before running artaxd or artax-cli. Start your daemon using `artaxd` from any directory, and stop it using `artax-cli stop`.
