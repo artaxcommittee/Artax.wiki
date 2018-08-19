@@ -7,7 +7,7 @@ It's a good practice to stop the wallet and backup your wallet.dat, Artax.conf a
 These are the default directories for the data directory where these files are stored:
 
 `Windows: ~\AppData\Roaming\ArtaxCore`<BR>
-`Linux: ~/.ArtaxCore/`<BR>
+`Linux: ~/.artaxCore/`<BR>
 `Mac: ~/Library/Application Support/ArtaxCore`<BR>
 where ~ represents the home directory of the login user.<BR>
 
