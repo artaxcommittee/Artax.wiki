@@ -6,10 +6,10 @@ It's a good practice to stop the wallet and backup your wallet.dat, Artax.conf a
 
 These are the default directories for the data directory where these files are stored:
 
-Windows: ~\AppData\Roaming\ArtaxCore
-Linux: ~/.ArtaxCore/
-Mac: ~/Library/Application Support/ArtaxCore
-where ~ represents the home directory of the login user.
+`Windows: ~\AppData\Roaming\ArtaxCore`<BR>
+`Linux: ~/.ArtaxCore/`<BR>
+`Mac: ~/Library/Application Support/ArtaxCore`<BR>
+where ~ represents the home directory of the login user.<BR>
 
 # Check existing wallet version
 Depending on the type of wallet you are running, here are a few ways to check the version that is currently running:
