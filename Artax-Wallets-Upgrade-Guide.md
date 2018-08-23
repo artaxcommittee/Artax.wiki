@@ -47,10 +47,10 @@ If you are using Windows, PuTTY is a very good SSH client that you can use to co
 Best to run these commands as user root to avoid having to deal with filesystem permissions.
 
 2. Check the current wallet version:
-./artax-cli getnetworkinfo | grep subversion
+artax-cli getnetworkinfo | grep subversion
 
 3. Stop the wallet service with:
-./artax-cli stop
+artax-cli stop
 
 Run the following command until the Artaxd process disappears. It usually takes around a minute for the process to this to happen.
 
