@@ -21,8 +21,8 @@ If you see Artax Core version 1.0.0.1 ..., you are running version  1.0.0.1 of t
 # For Linux CLI wallets, you can check the wallet version with this command from the shell:
 
 Go to Artax src folder
-run the below command
-./artax-cli getnetworkinfo | grep subversion
+run the below command:
+`./artax-cli getnetworkinfo | grep subversion`
 
 You will see "subversion" : "/Artax Core:1.0.0.1/" when you are running version 1.0.0.1 of the Artax wallet
 
@@ -47,27 +47,27 @@ If you are using Windows, PuTTY is a very good SSH client that you can use to co
 Best to run these commands as user root to avoid having to deal with filesystem permissions.
 
 2. Check the current wallet version:
-artax-cli getnetworkinfo | grep subversion
+`artax-cli getnetworkinfo | grep subversion`
 
 3. Stop the wallet service with:
-artax-cli stop
+`artax-cli stop`
 
 Run the following command until the Artaxd process disappears. It usually takes around a minute for the process to this to happen.
 
-ps aux | grep artaxd | grep -v grep
+`ps aux | grep artaxd | grep -v grep`
 
 4. Download the new wallet and unpack it:
-This command uses a short github url to download  https://github.com/artaxcommittee/Artax/releases/download/v1.4.0/artax-1.4.0-x86_64-linux.tar.gz  and unpack the binaries in the PATH:
+This command uses a short github url to download  https://github.com/artaxcommittee/Artax/releases/download/v1.4.0/artax-1.4.0-x86_64-linux.tar.gz and unpack the binaries in the PATH:
 
-wget -qO- https://git.io/fNXw9 | sudo tar xvz -C /usr/local/bin/
+`wget -qO- https://git.io/fNXw9 | sudo tar xvz -C /usr/local/bin/`
 
 5. Start the service:
-artaxd -daemon
+`artaxd -daemon`
 
 It will take 10 seconds or so before we can call it with the cli command.
 
 6. Use the cli command to check the wallet version:
-artax-cli getnetworkinfo | grep subversion
+`artax-cli getnetworkinfo | grep subversion`
 If this reports the new version, you are golden.
 
 # Verify that the new wallet is synching blocks
@@ -75,14 +75,14 @@ After every upgrade, please ensure that the wallet is synching the blocks and ha
 
 To check this on a Linux CLI wallet, run the following command:
 
-Artax-cli getinfo | egrep "blocks|connections"
+`Artax-cli getinfo | egrep "blocks|connections"`
 For Windows or OSX GUI wallets you can find this information from the top menu: Tools -> Information. You are looking for:
 
 Client version
 Current number of blocks
 Number of connections (out)
 If you are running a MasterNode
-Verify the status of the masternode with artax-cli masternode status from the CLI or masternode status from a GUI masternode. You should see "message" : "Masternode successfully started"
+Verify the status of the masternode with `artax-cli masternode status` from the CLI or `masternode status` from a GUI masternode. You should see "message" : "Masternode successfully started"
 
 If you get "message" : "Not capable masternode: Hot node, waiting for remote activation.", go the the upgraded Cold wallet and START the masternode again (i.e. startmasternode alias false MN1)
 
