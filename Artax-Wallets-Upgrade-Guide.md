@@ -16,7 +16,7 @@ Depending on the type of wallet you are running, here are a few ways to check th
 
 For Windows GUI wallet, select from the top menu: Help -> About Artax Core
 For OSX GUI wallet, select from the top menu: Artax Core -> About Artax Core
-If you see Artax Core version 1.0.0.1 ..., you are running version  1.0.0.1 of the Artax wallet
+If you see Artax Core version 1.4.0 ..., you are running version  1.4.0 of the Artax wallet
 
 # For Linux CLI wallets, you can check the wallet version with this command from the shell:
 
@@ -24,7 +24,7 @@ Go to Artax src folder
 run the below command:
 `./artax-cli getnetworkinfo | grep subversion`
 
-You will see "subversion" : "/Artax Core:1.0.0.1/" when you are running version 1.0.0.1 of the Artax wallet
+You will see "subversion" : "/Artax Core:1.4.0/" when you are running version 1.4.0 of the Artax wallet
 
 # Check for new wallet version releases
 Compiled wallets and source code archives will be available here for every release:
@@ -38,7 +38,8 @@ Download the archive with the new wallet. We are not covering compiling from sou
 # Windows and OSX GUI wallets
 For Windows and OSX, after you stop the wallet, just replace the old qt executable with the new one. Start it back and verify that the version of the wallet changed.
 
-# Linux CLI wallet
+# Linux CLI wallet (only if you installed the wallet using the Install script. If not, ask for help at the Discord channel)
+
 Here are the steps needed to upgrade the wallet normally used by Linux MasterNodes
 
 1. Login via SSH into the server and type the following command in the console as root:
@@ -57,9 +58,9 @@ Run the following command until the Artaxd process disappears. It usually takes 
 `ps aux | grep artaxd | grep -v grep`
 
 4. Download the new wallet and unpack it:
-This command uses a short github url to download  https://github.com/artaxcommittee/Artax/releases/download/v1.4.0/artax-1.4.0-x86_64-linux.tar.gz and unpack the binaries in the PATH:
+This command uses a short github url to download  https://github.com/artaxcommittee/Artax/releases/download/v1.5.0/Artax-1.5.0-x86_64-linux.tar.gz and unpack the binaries in the PATH:
 
-`wget -qO- https://git.io/fNXw9 | sudo tar xvz -C /usr/local/bin/`
+`wget -qO- https://github.com/artaxcommittee/Artax/releases/download/v1.5.0/Artax-1.5.0-x86_64-linux.tar.gz | sudo tar xvz -C /usr/local/bin/`
 
 5. Start the service:
 `artaxd -daemon`
